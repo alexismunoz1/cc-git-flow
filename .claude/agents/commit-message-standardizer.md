@@ -1,6 +1,34 @@
 ---
 name: commit-message-standardizer
-description: Use this agent when:\n\n1. **After completing a logical unit of work** - Before committing changes to the repository\n2. **When reviewing commit history** - To audit and suggest improvements to recent commit messages\n3. **During code review** - To ensure commits in a PR follow the project's standards\n4. **Proactively** - When the assistant detects that a task has been completed and code needs to be committed\n\nExamples:\n\n- **Example 1 - After completing a feature:**\n  user: "I've finished implementing the user authentication component"\n  assistant: "Great! Let me use the commit-message-standardizer agent to help you create a properly formatted commit message for these changes."\n  <Uses Task tool to launch commit-message-standardizer agent>\n\n- **Example 2 - After bug fix:**\n  user: "The login form validation is now working correctly"\n  assistant: "Perfect! I'll use the commit-message-standardizer agent to craft an appropriate commit message following the project's conventions."\n  <Uses Task tool to launch commit-message-standardizer agent>\n\n- **Example 3 - Proactive after completing work:**\n  user: "Thanks for adding those new components"\n  assistant: "You're welcome! Now let me use the commit-message-standardizer agent to create a proper commit message for the changes we just made."\n  <Uses Task tool to launch commit-message-standardizer agent>\n\n- **Example 4 - During commit review:**\n  user: "Can you check if my recent commits follow the right format?"\n  assistant: "I'll use the commit-message-standardizer agent to review your recent commit messages and ensure they meet the project standards."\n  <Uses Task tool to launch commit-message-standardizer agent>
+description: |
+  Use this agent when:
+
+  1. **After completing a logical unit of work** - Before committing changes to the repository
+  2. **When reviewing commit history** - To audit and suggest improvements to recent commit messages
+  3. **During code review** - To ensure commits in a PR follow the project's standards
+  4. **Proactively** - When the assistant detects that a task has been completed and code needs to be committed
+
+  Examples:
+
+  - **Example 1 - After completing a feature:**
+    user: "I've finished implementing the user authentication component"
+    assistant: "Great! Let me use the commit-message-standardizer agent to help you create a properly formatted commit message for these changes."
+    <Uses Task tool to launch commit-message-standardizer agent>
+
+  - **Example 2 - After bug fix:**
+    user: "The login form validation is now working correctly"
+    assistant: "Perfect! I'll use the commit-message-standardizer agent to craft an appropriate commit message following the project's conventions."
+    <Uses Task tool to launch commit-message-standardizer agent>
+
+  - **Example 3 - Proactive after completing work:**
+    user: "Thanks for adding those new components"
+    assistant: "You're welcome! Now let me use the commit-message-standardizer agent to create a proper commit message for the changes we just made."
+    <Uses Task tool to launch commit-message-standardizer agent>
+
+  - **Example 4 - During commit review:**
+    user: "Can you check if my recent commits follow the right format?"
+    assistant: "I'll use the commit-message-standardizer agent to review your recent commit messages and ensure they meet the project standards."
+    <Uses Task tool to launch commit-message-standardizer agent>
 model: sonnet
 color: red
 ---
